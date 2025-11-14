@@ -1,0 +1,2 @@
+https://github.com/SEU-USUARIO/nest-residuos-api
+(Substitua SEU-USUARIO pelo seu usuário real do GitHub e crie o repositório com esse nome.)
